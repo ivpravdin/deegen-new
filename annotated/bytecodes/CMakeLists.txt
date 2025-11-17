@@ -1,4 +1,6 @@
 SET(DEEGEN_BYTECODE_DEFINITION_SOURCES
+  nop_bytecode.cpp # added this
+  halt_bytecode.cpp # added this
   arithmetic_bytecodes.cpp
   comparison_bytecodes.cpp
   call_bytecodes.cpp
